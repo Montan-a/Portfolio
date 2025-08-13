@@ -10,7 +10,7 @@ const CertificationsSection = () => {
           Certifications
         </h2>
         <div className="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-          <CertificationCard
+          {/* <CertificationCard
             title="CompTIA Security+"
             issuer="CompTIA"
             date="TBD"
@@ -19,17 +19,17 @@ const CertificationsSection = () => {
             title="eLearnSecurity Junior Penetration Tester (eJPT)"
             issuer="INE"
             date="TBD"
-          />
+          /> */}
           <CertificationCard
             title="Cisco Certified CyberOps Associate"
             issuer="Cisco"
             date="In Progress"
           />
-          <CertificationCard
+          {/* <CertificationCard
             title="AWS Certified Cloud Practitioner"
             issuer="Amazon Web Services"
             date="TBD"
-          />
+          /> */}
         </div>
       </div>
     </section>

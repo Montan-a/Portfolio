@@ -14,7 +14,7 @@ const ContactSection = () => {
         </p>
         <div className="flex justify-center space-x-6">
           <a
-            href="mailto:jane.doe@email.com"
+            href="mailto:mshaw788@gmail.com"
             className="text-gray-300 hover:text-blue-400 transition-colors duration-300 flex flex-col items-center gap-2"
           >
             <Mail className="h-10 w-10" />
@@ -30,7 +30,7 @@ const ContactSection = () => {
             <span className="text-sm">LinkedIn</span>
           </a>
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/Montan-a"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-blue-400 transition-colors duration-300 flex flex-col items-center gap-2"

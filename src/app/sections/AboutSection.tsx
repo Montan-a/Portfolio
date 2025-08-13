@@ -11,8 +11,8 @@ const AboutSection = () => {
         <div className="flex flex-col md:flex-row items-center gap-10">
           <div className="md:w-1/3 text-center">
             <img
-              src="https://placehold.co/400x400/1F2937/7DD3FC?text=JD"
-              alt="Jane Doe"
+              src="/Rocko.jpg"
+              alt="Template Image"
               className="rounded-full w-64 h-64 mx-auto border-4 border-blue-500 shadow-lg"
             />
           </div>

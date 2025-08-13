@@ -10,6 +10,7 @@ const NavLink = ({
   children: React.ReactNode;
 }) => {
   const [activeSection, setActiveSection] = useState("home");
+
   useEffect(() => {
     const handleScroll = () => {
       const sections = document.querySelectorAll("section");
@@ -25,7 +26,6 @@ const NavLink = ({
           currentSection = section.id;
         }
       });
-      console.log("Current Section:", currentSection);
 
       setActiveSection(currentSection);
     };
@@ -33,6 +33,7 @@ const NavLink = ({
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
   const handleNavClick = (section: string) => {
     setActiveSection(section);
     document.getElementById(section)?.scrollIntoView({
